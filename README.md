@@ -1,4 +1,4 @@
-# GH Archive Lakehouse
+# Databricks Github Archive Lakehouse
 
 Incremental data pipeline on Databricks Free Edition. It ingests hourly GitHub event files, deduplicates events, quarantines bad rows, and serves tested dbt models. I built it to show ingestion, data quality, modeling, and automation end to end.  
 
